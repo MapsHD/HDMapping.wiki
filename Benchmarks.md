@@ -1,0 +1,21 @@
+# Benchmarks
+
+- https://arxiv.org/pdf/2507.16000
+- https://arxiv.org/pdf/2510.10660
+
+## Sub-pages
+
+- [Benchmarks / LIO](Benchmarks-LIO)
+- [Benchmarks / LIO+](Benchmarks-LIO-Plus)
+- [Benchmarks / AI_LIO](Benchmarks-AI-LIO)
+- [Benchmarks / AI_LIO+](Benchmarks-AI-LIO-Plus)
+- [Benchmarks / Loop Closure](Benchmarks-Loop-Closure)
+- [Benchmarks / Pairwise Point Cloud Matching](Benchmarks-Pairwise-Point-Cloud-Matching)
+- [Benchmarks / Relocalization With LiDAR](Benchmarks-Relocalization-With-Lidar)
+- [Benchmarks / LiDAR BA](Benchmarks-Lidar-BA)
+- [Benchmarks / LiDAR Point Representations](Benchmarks-Lidar-Point-Representations)
+- [Benchmarks / Lane Detection](Benchmarks-Lane-Detection)
+- [Benchmarks / Sign Detection](Benchmarks-Sign-Detection)
+- [Benchmarks / Dynamic Points Removal](Benchmarks-Dynamic-Points-Removal)
+- [Benchmarks / Radar Odometry](Benchmarks-Radar-Odometry)
+- [Benchmarks / Autonomous Vehicle](Benchmarks-Autonomous-Vehicle)
