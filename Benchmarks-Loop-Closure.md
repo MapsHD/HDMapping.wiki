@@ -33,3 +33,7 @@ Movie how to use it is available at [prepare training dataset movie](https://you
 - BTC: A Binary and Triangle Combined Descriptor for 3D Place Recognition Unlisted [YT](https://www.youtube.com/watch?v=zB4Xqi3-J9U)
 - https://github.com/MapsHD/SemanticLoopClosure
 - https://github.com/mit-spark/kiss-matcher
+- https://github.com/zjuluolun/BEVPlace2
+- https://github.com/csiro-robotics/LoGG3D-Net
+- https://github.com/PRBonn/OverlapNet
+- https://arxiv.org/pdf/2607.21138

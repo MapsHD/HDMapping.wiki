@@ -1,5 +1,5 @@
 If You are looking for end-to-end mobile mapping framework You can start from this project.
-We provide a benchmark for other approaches: BIEVR-LIO (2026), SE3-LIO (2026), EllipseLIO(2026), D-LIO (2026), FORM (2026), Super-LIO (2026), DALI_SLAM (2025), lidar_odometry_ros_wrapper (2025), SuperOdometry (2021), mola_lidar_odometry (2025), RESPLE (2025), GenZ-ICP (2025), MM-LINS (2025), Voxel-SLAM (2024), NV-LIOM (2024), c3p-voxelmap (2024), I2EKF-LO (2024), LIO-EKF (2024), iG-LIO (2024), GLIM (2024), Point-LIO (2024), LOG-LIO2 (2024), DLIO (2023), SLICT (2023), RA-L, KISS-ICP (2023), Faster-LIO (2022), VoxelMap (2022), DLO (2022), CT-ICP (2021), FAST-LIO (2020), LOAM-Livox (2019), LeGO-LOAM (2018).
+We provide a benchmark for other approaches: RKO-LIO (2026), R-VoxelMap (2026), BIEVR-LIO (2026), SE3-LIO (2026), EllipseLIO(2026), D-LIO (2026), FORM (2026), Super-LIO (2026), DALI_SLAM (2025), lidar_odometry_ros_wrapper (2025), SuperOdometry (2021), mola_lidar_odometry (2025), RESPLE (2025), GenZ-ICP (2025), MM-LINS (2025), Voxel-SLAM (2024), NV-LIOM (2024), c3p-voxelmap (2024), I2EKF-LO (2024), LIO-EKF (2024), iG-LIO (2024), GLIM (2024), Point-LIO (2024), LOG-LIO2 (2024), DLIO (2023), SLICT (2023), RA-L, KISS-ICP (2023), Faster-LIO (2022), VoxelMap (2022), DLO (2022), CT-ICP (2021), FAST-LIO (2020), LOAM-Livox (2019), LeGO-LOAM (2018).
 **Our goal is to find/develop/discover best end-to-end mobile mapping framework.**
 To cite benchmark suite please use as follows:
 ```
@@ -34,40 +34,43 @@ It is designed for a benchmark.
 
 - https://github.com/MapsHD/benchmark-HDMapping-ground-truth (2026, 'under review', [movie](https://youtu.be/8sHyUNC3mZs))
 - [1] https://github.com/MapsHD/benchmark-HDMapping_LIO-to-HDMapping (2026, 'under review', [movie](https://youtu.be/9AUvPTLUcos))
-- [2] https://github.com/MapsHD/benchmark-BIEVR-LIO-to-HDMapping (2026, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/bievr-lio.bib), movie ToDo)
-- [3] https://github.com/MapsHD/benchmark-SE3-LIO-to-HDMapping (2026, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SE3-LIO.bib), movie ToDo)
-- [4] https://github.com/MapsHD/benchmark-EllipseLIO-to-HDMapping (2026, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/EllipseLIO.bib), movie ToDo)
-- [5] https://github.com/MapsHD/benchmark-D-LIO-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/D-LIO.bib), movie ToDo)
-- [6] https://github.com/MapsHD/benchmark-FORM-to-HDMapping (2026, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/form.bib), [movie](https://youtu.be/2c2ySFIncyA))
-- [7] https://github.com/MapsHD/benchmark-Super-LIO-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Super-LIO.bib), [movie](https://youtu.be/CQmLOdV_mQA))
-- [8] https://github.com/MapsHD/benchmark-DALI_SLAM-to-HDMapping (2025, Elsevier ISPRS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/DALI-SLAM.bib))
-- [9] https://github.com/MapsHD/benchmark-lidar_odometry_ros_wrapper-to-HDMapping (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/lidar_odometry_ros_wrapper.bib), [movie](https://youtu.be/w233P_MZMWk))
-- [10] https://github.com/MapsHD/benchmark-SuperOdometry-to-HDMapping (2021, IROS, 2025, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SuperOdometry.bib), [movie](https://youtu.be/2bRunzG43sw))
-- [11] https://github.com/MapsHD/benchmark-mola_lidar_odometry-to-HDMapping (2025, IJRR, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/mola-lidar-odometry.bib), [movie](https://youtu.be/KcVTTurel44)) 
-- [12] https://github.com/MapsHD/benchmark-RESPLE-to-HDMapping (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/RESPLE.bib), [movie](https://youtu.be/5PAB4xJmMoo)) (ToDo --> add to automated benchmark)
-- [13] https://github.com/MapsHD/benchmark-GenZ-ICP-to-HDMapping (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/GenZ-ICP.bib), [movie](https://youtu.be/vgGkucOBVg4))
-- [14] https://github.com/MapsHD/benchmark-MM-LINS-to-HDMapping (2025, TIV, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/MM-LINS.bib), movie ToDo)
-- [15] https://github.com/MapsHD/benchmark-PIN-SLAM-to-HDMapping (2024, TRO, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/PIN-SLAM.bib), movie ToDo)
-- [16] https://github.com/MapsHD/benchmark-SR-LIO-to-HDMapping (2024, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/sr-lio.bib), movie ToDo)
-- [17] https://github.com/MapsHD/benchmark-Voxel-SLAM-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Voxel-SLAM.bib), 2nd place ICRA HILTI 2023 SLAM Challenge, 1st place ICCV 2023 SLAM Challenge, movie ToDo)
-- [18] https://github.com/MapsHD/benchmark-NV-LIOM-to-HDMapping (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/NV-LIOM.bib), movie ToDo)
-- [19] https://github.com/MapsHD/benchmark-c3p-voxelmap-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/c3p-voxelmap.bib), movie ToDo)
-- [20] https://github.com/MapsHD/benchmark-I2EKF-LO-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/I2EKF-LO.bib), [movie](https://youtu.be/B2358Gn62Ho))  
-- [21] https://github.com/MapsHD/benchmark-LIO-EKF-to-HDMapping (2024, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-EKF.bib), [movie](https://youtu.be/R4Cn1LJ4U_E))
-- [22] https://github.com/MapsHD/benchmark-iG-LIO-to-HDMapping (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/iG-LIO.bib), [movie](https://youtu.be/KlZf7nHeVmI))
-- [23] https://github.com/MapsHD/benchmark-GLIM-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/GLIM.bib), [movie](https://youtu.be/zyZDJECqOG0))
-- [24] https://github.com/MapsHD/benchmark-Point-LIO-to-HDMapping (2024, JAIS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Point-LIO.bib), [movie](https://youtu.be/JlD1hDJHcrs))
-- [25] https://github.com/MapsHD/benchmark-LOG-LIO2-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LOG-LIO2.bib), movie ToDo) 
-- [26] https://github.com/MapsHD/benchmark-DLIO-to-HDMapping (2023, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/DLIO.bib), [movie](https://youtu.be/xFLqFcoAtk8))
-- [27] https://github.com/MapsHD/benchmark-SLICT-to-HDMapping (2023, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SLICT.bib), [movie](https://youtu.be/TUaJN7FJOFU))
-- [28] https://github.com/MapsHD/benchmark-KISS-ICP-to-HDMapping (2023, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/KISS-ICP.bib), [movie](https://youtu.be/GyB8UuQN0Io))
-- [29] https://github.com/MapsHD/benchmark-Faster-LIO-to-HDMapping (2022, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Faster-LIO.bib), [movie](https://youtu.be/bV1jgF_m-Zo))
-- [30] https://github.com/MapsHD/benchmark-VoxelMap-to-HDMapping (2022, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/VoxelMap.bib), [movie](https://youtu.be/oRiuvJRNl-c))
-- [31] https://github.com/MapsHD/benchmark-DLO-to-HDMapping (2022, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/DLO.bib), [movie](https://youtu.be/-UH81mNLw8Q))
-- [32] https://github.com/MapsHD/benchmark-CT-ICP-to-HDMapping (2021, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/CT-ICP.bib), [movie](https://youtu.be/swEsJHwtE50))
-- [33] https://github.com/MapsHD/benchmark-FAST-LIO-to-HDMapping (2020, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/FAST-LIO.bib), [movie](https://youtu.be/ENlaQTtOXEM))
-- [34] https://github.com/MapsHD/benchmark-LOAM-Livox-to-HDMapping (2019, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/loam_livox.bib), [movie](https://youtu.be/MbKHTmUcI2w))
-- [35] https://github.com/MapsHD/benchmark-LeGO-LOAM-to-HDMapping (2018, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/legoloam2018.bib), [movie](https://youtu.be/WpFBXe1zKto))
+- [2] https://github.com/MapsHD/benchmark-rko_lio-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/RKO-LIO.bib), movie ToDo)
+- [3] https://github.com/MapsHD/benchmark-R-VoxelMap-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/R-VoxelMap.bib), movie ToDo)
+- [4] https://github.com/MapsHD/benchmark-BIEVR-LIO-to-HDMapping (2026, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/bievr-lio.bib), movie ToDo)
+- [5] https://github.com/MapsHD/benchmark-SE3-LIO-to-HDMapping (2026, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SE3-LIO.bib), movie ToDo)
+- [6] https://github.com/MapsHD/benchmark-EllipseLIO-to-HDMapping (2026, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/EllipseLIO.bib), movie ToDo)
+- [7] https://github.com/MapsHD/benchmark-D-LIO-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/D-LIO.bib), movie ToDo)
+- [8] https://github.com/MapsHD/benchmark-FORM-to-HDMapping (2026, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/form.bib), [movie](https://youtu.be/2c2ySFIncyA))
+- [9] https://github.com/MapsHD/benchmark-Super-LIO-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Super-LIO.bib), [movie](https://youtu.be/CQmLOdV_mQA))
+- [10] https://github.com/MapsHD/benchmark-DALI_SLAM-to-HDMapping (2025, Elsevier ISPRS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/DALI-SLAM.bib))
+- [11] https://github.com/MapsHD/benchmark-lidar_odometry_ros_wrapper-to-HDMapping (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/lidar_odometry_ros_wrapper.bib), [movie](https://youtu.be/w233P_MZMWk))
+- [12] https://github.com/MapsHD/benchmark-SuperOdometry-to-HDMapping (2021, IROS, 2025, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SuperOdometry.bib), [movie](https://youtu.be/2bRunzG43sw))
+- [13] https://github.com/MapsHD/benchmark-mola_lidar_odometry-to-HDMapping (2025, IJRR, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/mola-lidar-odometry.bib), [movie](https://youtu.be/KcVTTurel44)) 
+- [14] https://github.com/MapsHD/benchmark-RESPLE-to-HDMapping (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/RESPLE.bib), [movie](https://youtu.be/5PAB4xJmMoo)) (ToDo --> add to automated benchmark)
+- [15] https://github.com/MapsHD/benchmark-GenZ-ICP-to-HDMapping (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/GenZ-ICP.bib), [movie](https://youtu.be/vgGkucOBVg4))
+- [16] https://github.com/MapsHD/benchmark-MM-LINS-to-HDMapping (2025, TIV, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/MM-LINS.bib), movie ToDo)
+- [17] https://github.com/MapsHD/benchmark-PIN-SLAM-to-HDMapping (2024, TRO, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/PIN-SLAM.bib), movie ToDo)
+- [18] https://github.com/MapsHD/benchmark-SR-LIO-to-HDMapping (2024, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/sr-lio.bib), movie ToDo)
+- [19] https://github.com/MapsHD/benchmark-Voxel-SLAM-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Voxel-SLAM.bib), 2nd place ICRA HILTI 2023 SLAM Challenge, 1st place ICCV 2023 SLAM Challenge, movie ToDo)
+- [20] https://github.com/MapsHD/benchmark-NV-LIOM-to-HDMapping (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/NV-LIOM.bib), movie ToDo)
+- [21] https://github.com/MapsHD/benchmark-c3p-voxelmap-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/c3p-voxelmap.bib), movie ToDo)
+- [22] https://github.com/MapsHD/benchmark-I2EKF-LO-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/I2EKF-LO.bib), [movie](https://youtu.be/B2358Gn62Ho))  
+- [23] https://github.com/MapsHD/benchmark-LIO-EKF-to-HDMapping (2024, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-EKF.bib), [movie](https://youtu.be/R4Cn1LJ4U_E))
+- [24] https://github.com/MapsHD/benchmark-iG-LIO-to-HDMapping (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/iG-LIO.bib), [movie](https://youtu.be/KlZf7nHeVmI))
+- [25] https://github.com/MapsHD/benchmark-GLIM-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/GLIM.bib), [movie](https://youtu.be/zyZDJECqOG0))
+- [26] https://github.com/MapsHD/benchmark-Point-LIO-to-HDMapping (2024, JAIS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Point-LIO.bib), [movie](https://youtu.be/JlD1hDJHcrs))
+- [27] https://github.com/MapsHD/benchmark-LOG-LIO2-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LOG-LIO2.bib), movie ToDo)
+- [28] https://github.com/MapsHD/benchmark-PV-LIO-to-HDMapping (2023, no publication, movie ToDo) 
+- [29] https://github.com/MapsHD/benchmark-DLIO-to-HDMapping (2023, ICRA, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/DLIO.bib), [movie](https://youtu.be/xFLqFcoAtk8))
+- [30] https://github.com/MapsHD/benchmark-SLICT-to-HDMapping (2023, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SLICT.bib), [movie](https://youtu.be/TUaJN7FJOFU))
+- [31] https://github.com/MapsHD/benchmark-KISS-ICP-to-HDMapping (2023, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/KISS-ICP.bib), [movie](https://youtu.be/GyB8UuQN0Io))
+- [32] https://github.com/MapsHD/benchmark-Faster-LIO-to-HDMapping (2022, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Faster-LIO.bib), [movie](https://youtu.be/bV1jgF_m-Zo))
+- [33] https://github.com/MapsHD/benchmark-VoxelMap-to-HDMapping (2022, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/VoxelMap.bib), [movie](https://youtu.be/oRiuvJRNl-c))
+- [34] https://github.com/MapsHD/benchmark-DLO-to-HDMapping (2022, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/DLO.bib), [movie](https://youtu.be/-UH81mNLw8Q))
+- [35] https://github.com/MapsHD/benchmark-CT-ICP-to-HDMapping (2021, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/CT-ICP.bib), [movie](https://youtu.be/swEsJHwtE50))
+- [36] https://github.com/MapsHD/benchmark-FAST-LIO-to-HDMapping (2020, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/FAST-LIO.bib), [movie](https://youtu.be/ENlaQTtOXEM))
+- [37] https://github.com/MapsHD/benchmark-LOAM-Livox-to-HDMapping (2019, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/loam_livox.bib), [movie](https://youtu.be/MbKHTmUcI2w))
+- [38] https://github.com/MapsHD/benchmark-LeGO-LOAM-to-HDMapping (2018, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/legoloam2018.bib), [movie](https://youtu.be/WpFBXe1zKto))
 
 [qualitative evaluation benchmark movie](https://youtu.be/C0CcG9vAokY)
 [quantitative evaluation benchmark movie](https://youtu.be/PsJaXpWFAis)
@@ -123,10 +126,7 @@ Required PCD format:
 - https://github.com/KTH-RPL/DynamicMap_Benchmark (2023, ITSC, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/dufomap.bib), dynamic scenes) 
 
 ToDo Build Success:
-- https://github.com/PRBonn/rko_lio (2026)
-- https://github.com/NKU-MobFly-Robotics/R-VoxelMap (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/R-VoxelMap.bib)) - Marcin
-- https://github.com/HViktorTsoi/PV-LIO (2023, no publication) - Marcin
-- https://github.com/SlamCabbage/Optimized-SC-F-LOAM (2022, CVCI, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-F-LOAM.bib)) - Marcin
+- https://github.com/SlamCabbage/Optimized-SC-F-LOAM (2022, CVCI, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-F-LOAM.bib)) - Marcin (Scan Context-based loop closure)
 - https://github.com/wh200720041/floam (2021, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/F-LOAM.bib)) - Piotr 1
 - https://github.com/MapsHD/benchmark-LIO-SAM-to-HDMapping (2020, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-SAM.bib), with loop closures) - Piotr 2
 - https://github.com/herrmy86/Voxel-SLAM-intensity/tree/main
@@ -149,33 +149,33 @@ ToDo Build issues:
 - https://github.com/gisbi-kim/SC-LeGO-LOAM (2018, IEEE/RSJ, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-LeGO-LOAM.bib))
   
 ToDo: check if addressed
+- https://github.com/dongjae0107/LAPS (2026)
+- https://xiaofan4122.github.io/Elevator_LIO_Page/ (2026)
+- CMLGF-LIO https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/71/2026/ (2026)
+- https://github.com/eugeniu1994/MAP_LIO (2026)
+- ieeexplore.ieee.org/document/11264316/ (2026)
+- https://arxiv.org/html/2608.14996v1 (2026)
 - LF-GICP: Parameter-Free Degeneracy-Aware LiDAR Odometry via a Voxel-Normal Localizability Field (2026)
 - https://www.mdpi.com/1424-8220/26/6/1810 (2026)
 - RCP-LO: A Relative Coordinate Prediction Framework for Generalizable Deep LiDAR Odometry (2026)
-- https://arxiv.org/pdf/2503.12660 - KISS-SLAM
-- https://arxiv.org/pdf/2509.06593 - rko-lio
-- https://arxiv.org/pdf/2410.05433 - 2FAST-LAMA
-- https://arxiv.org/pdf/2410.08935 - VOXEL-SLAM
-- https://arxiv.org/pdf/2204.04932 - SC-F-LOAM
-- https://www.mdpi.com/1424-8220/22/2/520 - LEGO-LOAM-SC
-- https://arxiv.org/pdf/1907.02233 - LINS-SLAM
-- https://github.com/hku-mars/fast-livo
-- https://github.com/TixiaoShan/LVI-SAM
-- https://github.com/HxCa1/BEV-LIO-LC
-- https://github.com/hku-mars/fast-livo2
-- https://github.com/dongjae0107/LAPS
-- https://github.com/eugeniu1994/MAP_LIO
-- https://research.buaa.edu.cn/en/publications/ve-liom-a-versatile-and-efficient-lidar-inertial-odometry-and-map/
-- https://www.mdpi.com/2072-4292/15/20/5074
-- https://www.mdpi.com/2072-4292/17/15/2656
-- https://ieeexplore.ieee.org/document/10237251
-- CMLGF-LIO https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/71/2026/
-- https://github.com/MIT-SPARK/spark-fast-lio
-- https://github.com/HViktorTsoi/PV-LIO
-- https://xiaofan4122.github.io/Elevator_LIO_Page/
-- https://github.com/lovelyyoshino/FAST_LIO2_Noted
-- https://github.com/zlwang7/S-FAST_LIO
-- https://github.com/HesaiTechnology-Spatial-Perception/FAST_LIO_Hesai
-- https://github.com/rsasaki0109/li_slam_ros2
-- https://github.com/APRIL-ZJU/Coco-LIC
-- ieeexplore.ieee.org/document/11264316/
+- https://github.com/MIT-SPARK/spark-fast-lio (2025)
+- https://arxiv.org/pdf/2503.12660 - KISS-SLAM (2025)
+- https://github.com/HxCa1/BEV-LIO-LC (2025)
+- https://arxiv.org/pdf/2410.05433 - 2FAST-LAMA (2025)
+- https://www.mdpi.com/2072-4292/17/15/2656 (2025)
+- https://arxiv.org/pdf/2410.08935 - VOXEL-SLAM (2024)
+- https://github.com/hku-mars/fast-livo2 (2024)
+- https://research.buaa.edu.cn/en/publications/ve-liom-a-versatile-and-efficient-lidar-inertial-odometry-and-map/ (2024)
+- https://www.mdpi.com/2072-4292/15/20/5074 (2023)
+- PVE-LIOM https://ieeexplore.ieee.org/document/10237251 (2023)
+- https://github.com/APRIL-ZJU/Coco-LIC (2023)
+- https://github.com/HViktorTsoi/PV-LIO (2023, addressed)
+- https://arxiv.org/pdf/2204.04932 - SC-F-LOAM (2022)
+- https://github.com/hku-mars/fast-livo (2022)
+- https://www.mdpi.com/1424-8220/22/2/520 - LEGO-LOAM-SC (2022)
+- https://github.com/lovelyyoshino/FAST_LIO2_Noted (2022)
+- S-FAST_LIO https://github.com/zlwang7/S-FAST_LIO (2022)
+- https://github.com/TixiaoShan/LVI-SAM (2021)
+- https://github.com/HesaiTechnology-Spatial-Perception/FAST_LIO_Hesai (2021)
+- https://arxiv.org/pdf/1907.02233 - LINS-SLAM (2020)
+- https://github.com/rsasaki0109/li_slam_ros2 (2020)
