@@ -48,7 +48,7 @@ prime-run ./build/bin/multi_view_tls_registration_step_2
 3. Install dependencies:
 
 ```bash
-brew install cmake opencv
+brew install cmake opencv proj
 ```
 
 **Build:**
