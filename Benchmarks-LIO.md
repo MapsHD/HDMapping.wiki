@@ -150,10 +150,10 @@ ToDo Build issues:
   
 ToDo: check if addressed
 - https://github.com/alvgaona/fr-lio/tree/main (2026)
-- https://github.com/dongjae0107/LAPS (2026)
+- https://github.com/dongjae0107/LAPS (2026) Piotr
 - https://xiaofan4122.github.io/Elevator_LIO_Page/ (2026)
 - CMLGF-LIO https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/71/2026/ (2026)
-- https://github.com/eugeniu1994/MAP_LIO (2026)
+- https://github.com/eugeniu1994/MAP_LIO (2026) Piotr
 - ieeexplore.ieee.org/document/11264316/ (2026)
 - https://arxiv.org/html/2608.14996v1 (2026)
 - LF-GICP: Parameter-Free Degeneracy-Aware LiDAR Odometry via a Voxel-Normal Localizability Field (2026)
