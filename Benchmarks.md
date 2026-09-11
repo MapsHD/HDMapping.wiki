@@ -7,8 +7,6 @@ ToDo
 - https://github.com/r-lidar/arbor
 - https://github.com/csiro-robotics/raycloudtools
 
-add TLS dataset https://github.com/lyb-tjnu/tjnu_tls,  add methods GROR, K4PCS, TEASER++, MAC, SC²-PCR++ to benchmark
-
 ## Sub-pages
 
 - [Benchmarks / LIO](Benchmarks-LIO)
