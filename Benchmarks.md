@@ -25,4 +25,4 @@ add TLS dataset https://github.com/lyb-tjnu/tjnu_tls,  add methods GROR, K4PCS, 
 - [Benchmarks / Dynamic Points Removal](Benchmarks-Dynamic-Points-Removal)
 - [Benchmarks / Radar Odometry](Benchmarks-Radar-Odometry)
 - [Benchmarks / Autonomous Vehicle](Benchmarks-Autonomous-Vehicle)
-- [Benchmarks / Terrestrial Laser Scanner Multi View Registration] (Benchmarks-Terrestrial-Laser-Scanner-Multi-View-Registration)
+- [Benchmarks / Terrestrial Laser Scanner Multi View Registration](Benchmarks-Terrestrial-Laser-Scanner-Multi-View-Registration)
