@@ -23,7 +23,7 @@ cd HDMapping
 ./ubuntu-24.04-apt-requirements.sh
 
 # Auto-optimized build (detects your CPU automatically)
-cmake -B build -S . -DCMAKE_BUILD_TYPE=Release
+cmake -B build -S . -DCMAKE_BUILD_TYPE=Release -DBUILD_WITH_UTILITY_APPLICATION:BOOL=ON
 cmake --build build --config Release -j
 ```
 
@@ -153,7 +153,7 @@ sudo apt-get install freeglut3-dev libeigen3-dev liblaszip-dev libopencv-dev
 Next build Debian package:
 
 ```
-cmake .. -DBUILD_WITH_BUNDLED_FREEGLUT=0 -DBUILD_WITH_BUNDLED_EIGEN=0 -DBUILD_WITH_BUNDLED_LIBLASZIP=0 -DCMAKE_BUILD_TYPE=Release
+cmake .. -DBUILD_WITH_BUNDLED_FREEGLUT=0 -DBUILD_WITH_BUNDLED_EIGEN=0 -DBUILD_WITH_BUNDLED_LIBLASZIP=0 -DBUILD_WITH_UTILITY_APPLICATION:BOOL=ON -DCMAKE_BUILD_TYPE=Release
 make -j16
 make package
 ```
