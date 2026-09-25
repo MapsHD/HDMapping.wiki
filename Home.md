@@ -11,6 +11,7 @@ publications and the LiDAR/LIO odometry benchmark suite.
 - [Compatible Community Projects](Compatible-Community-Projects)
 - [Hardware](Hardware)
 - [Build and Installation](Build-and-Installation)
+- [File Formats](File-Formats)
 - [Knowledge Base](Knowledge-Base)
 - [Tools for coloring and georeferencing](Tools-for-coloring-and-georeferencing)
 - [Videos](Videos)

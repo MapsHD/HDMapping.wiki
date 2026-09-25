@@ -4,6 +4,7 @@
 - [Applications](Applications)
 - [Hardware](Hardware)
 - [Build and Installation](Build-and-Installation)
+- [File Formats](File-Formats)
 - [Tools](Tools)
 - [Videos](Videos)
 - [Knowledge Base](Knowledge-Base)
