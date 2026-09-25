@@ -5,7 +5,7 @@
 - [Hardware](Hardware)
 - [Build and Installation](Build-and-Installation)
 - [File Formats](File-Formats)
-- [Tools](Tools)
+- [Extra tools](Tools-for-coloring-and-georeferencing)
 - [Videos](Videos)
 - [Knowledge Base](Knowledge-Base)
 - [Compatible Community Projects](Compatible-Community-Projects)
