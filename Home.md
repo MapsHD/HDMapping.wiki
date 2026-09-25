@@ -12,5 +12,5 @@ publications and the LiDAR/LIO odometry benchmark suite.
 - [Hardware](Hardware)
 - [Build and Installation](Build-and-Installation)
 - [Knowledge Base](Knowledge-Base)
-- [Tools](Tools)
+- [Tools for coloring and georeferencing](Tools)
 - [Videos](Videos)
