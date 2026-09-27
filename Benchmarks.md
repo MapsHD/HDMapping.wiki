@@ -24,3 +24,6 @@ ToDo
 - [Benchmarks / Radar Odometry](Benchmarks-Radar-Odometry)
 - [Benchmarks / Autonomous Vehicle](Benchmarks-Autonomous-Vehicle)
 - [Benchmarks / Terrestrial Laser Scanner Multi View Registration](Benchmarks-Terrestrial-Laser-Scanner-Multi-View-Registration)
+- [Benchmarks / VIO](Benchmarks-VIO)
+- [Benchmarks / DVI)](Benchmarks-DVIO)
+
