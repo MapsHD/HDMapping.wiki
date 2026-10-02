@@ -8,6 +8,7 @@ ToDo
 - https://github.com/csiro-robotics/raycloudtools
 - https://github.com/behnamasadi/robotic_notes/tree/master/lio_benchmark
 - https://liobench.github.io/LIOBench/#/
+- https://github.com/sbassetto/hml-lidar-cave-mapping/releases/tag/RevA-v1.0.0
 
 ## Sub-pages
 
