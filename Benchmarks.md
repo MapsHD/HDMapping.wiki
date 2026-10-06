@@ -29,4 +29,5 @@ ToDo
 - [Benchmarks / Terrestrial Laser Scanner Multi View Registration](Benchmarks-Terrestrial-Laser-Scanner-Multi-View-Registration)
 - [Benchmarks / VIO](Benchmarks-VIO)
 - [Benchmarks / DVIO](Benchmarks-DVIO)
+- [Benchmarks / 360-camera](Benchmarks-360-camera)
 
