@@ -69,9 +69,10 @@ It is designed for a benchmark.
 - [34] https://github.com/MapsHD/benchmark-DLO-to-HDMapping (2022, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/DLO.bib), [movie](https://youtu.be/-UH81mNLw8Q))
 - [35] https://github.com/MapsHD/benchmark-floam-to-HDMapping (2021, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/F-LOAM.bib), movie ToDo)
 - [36] https://github.com/MapsHD/benchmark-CT-ICP-to-HDMapping (2021, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/CT-ICP.bib), [movie](https://youtu.be/swEsJHwtE50))
-- [37] https://github.com/MapsHD/benchmark-FAST-LIO-to-HDMapping (2020, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/FAST-LIO.bib), [movie](https://youtu.be/ENlaQTtOXEM))
-- [38] https://github.com/MapsHD/benchmark-LOAM-Livox-to-HDMapping (2019, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/loam_livox.bib), [movie](https://youtu.be/MbKHTmUcI2w))
-- [39] https://github.com/MapsHD/benchmark-LeGO-LOAM-to-HDMapping (2018, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/legoloam2018.bib), [movie](https://youtu.be/WpFBXe1zKto))
+- [37] https://github.com/MapsHD/benchmark-LIO-SAM-to-HDMapping (2020, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-SAM.bib), with loop closures)
+- [38] https://github.com/MapsHD/benchmark-FAST-LIO-to-HDMapping (2020, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/FAST-LIO.bib), [movie](https://youtu.be/ENlaQTtOXEM))
+- [39] https://github.com/MapsHD/benchmark-LOAM-Livox-to-HDMapping (2019, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/loam_livox.bib), [movie](https://youtu.be/MbKHTmUcI2w))
+- [40] https://github.com/MapsHD/benchmark-LeGO-LOAM-to-HDMapping (2018, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/legoloam2018.bib), [movie](https://youtu.be/WpFBXe1zKto))
 
 [qualitative evaluation benchmark movie](https://youtu.be/C0CcG9vAokY)
 [quantitative evaluation benchmark movie](https://youtu.be/PsJaXpWFAis)
@@ -129,7 +130,6 @@ Required PCD format:
 
 ToDo Build Success:
 - https://github.com/SlamCabbage/Optimized-SC-F-LOAM (2022, CVCI, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-F-LOAM.bib)) - Marcin (Scan Context-based loop closure)
-- https://github.com/MapsHD/benchmark-LIO-SAM-to-HDMapping (2020, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-SAM.bib), with loop closures) - Piotr 2
 - https://github.com/herrmy86/Voxel-SLAM-intensity/tree/main
   
 ToDo Build issues:
