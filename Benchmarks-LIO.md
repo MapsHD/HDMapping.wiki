@@ -150,6 +150,7 @@ ToDo Build issues:
 - https://github.com/gisbi-kim/SC-LeGO-LOAM (2018, IEEE/RSJ, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-LeGO-LOAM.bib))
   
 ToDo: check if addressed
+- https://github.com/cocel-postech/genz-lio (2026)
 - https://github.com/url-kaist/se3-livom-comfort (2026)
 - https://github.com/Tim-HW/glass-lio/tree/main (2026)
 - https://github.com/IMRL/FMCW-LIO (2026)
