@@ -1,0 +1,3 @@
+- https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU
+- https://github.com/CathIAS/TLIO
+- https://github.com/jpsml/6-DOF-Inertial-Odometry
