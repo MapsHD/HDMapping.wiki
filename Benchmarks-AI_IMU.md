@@ -2,3 +2,4 @@
 - https://github.com/CathIAS/TLIO
 - https://github.com/jpsml/6-DOF-Inertial-Odometry
 - https://github.com/[haleqiu/AirIMU](https://github.com/haleqiu/AirIMU)
+- https://github.com/Air-IO/Air-IO
