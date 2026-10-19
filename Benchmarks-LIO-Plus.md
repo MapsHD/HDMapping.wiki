@@ -43,3 +43,5 @@
 - https://arxiv.org/pdf/2505.06483
 - https://github.com/hku-mars/fast-livo
 - https://github.com/MISTLab/Intensity_based_LiDAR_SLAM
+- https://www.sciencedirect.com/science/article/pii/S0921889024002483
+- https://arxiv.org/pdf/2610.23595
