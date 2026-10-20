@@ -25,7 +25,9 @@ cd HDMapping
 # Auto-optimized build (detects your CPU automatically)
 cmake -B build -S . -DCMAKE_BUILD_TYPE=Release -DBUILD_WITH_UTILITY_APPLICATION:BOOL=ON
 cmake --build build --config Release -j
+sudo cmake --install build --config Release
 ```
+
 
 **Laptops with hybrid NVIDIA/Intel graphics:** the raylib-based apps (e.g. `multi_view_tls_registration_step_2`) may default to the integrated GPU even with `prime-select nvidia` set, since PRIME's on-demand/offload mode is a per-launch choice, not a system default. Force the discrete NVIDIA GPU with:
 
