@@ -228,4 +228,4 @@ ToDo: check if addressed
 - https://github.com/RoboFeng/RI-LIO
 - https://github.com/unitreerobotics/point_lio_unilidar
 - https://github.com/thisparticle/btsa (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/A-Dynamic-Aware-LIO.bib), dynamic scenes) 
-
+- https://github.com/KIT-ISAS/lili-om
