@@ -168,7 +168,7 @@ Required PCD format:
 - https://github.com/KTH-RPL/DynamicMap_Benchmark (2023, ITSC, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/dufomap.bib), dynamic scenes) 
 
 ToDo Build Success:
-- https://github.com/SlamCabbage/Optimized-SC-F-LOAM (2022, CVCI, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-F-LOAM.bib)) - Marcin (Scan Context-based loop closure)
+- https://github.com/SlamCabbage/Optimized-SC-F-LOAM (2022, CVCI, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-F-LOAM.bib))
 - https://github.com/herrmy86/Voxel-SLAM-intensity/tree/main
   
 ToDo Build issues:
