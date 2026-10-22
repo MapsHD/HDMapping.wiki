@@ -154,7 +154,6 @@ Algorithms with unsolved issues
 - https://github.com/MapsHD/benchmark-KISS-SLAM-to-HDMapping (2025, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/kiss-slam.bib)) (not solved issue https://github.com/kpmrozowski/KISS-SLAM-to-HDMapping/issues/1)
 - https://github.com/MapsHD/benchmark-MAD-ICP-to-HDMapping (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/MAD-ICP.bib), compatibilty issue - only trajectory provided, repository inactive)
 - https://github.com/Ji1Xingyu/lio_gvm (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-GVM.bib)) (not solved issues: https://github.com/Ji1Xingyu/lio_gvm/issues/13, https://github.com/Ji1Xingyu/lio_gvm/issues/12, https://github.com/Ji1Xingyu/lio_gvm/issues/7)
-- https://github.com/thisparticle/btsa (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/A-Dynamic-Aware-LIO.bib), dynamic scenes) unsolved issue https://github.com/thisparticle/btsa/issues/4
 - https://github.com/BrenYi/Light-LOAM (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Light-LOAM.bib)) (issue) https://github.com/BrenYi/Light-LOAM/issues/6
 - https://github.com/clegenti/2fast2lamaa (2025, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/2FAST-2LAMAA.bib)) (issue) https://github.com/clegenti/2fast2lamaa/issues/4
 - https://github.com/Livox-SDK/LIO-Livox (2026, Livox proprietary, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-Livox.bib)) (doesn't support non-repetitive lidar https://github.com/Livox-SDK/LIO-Livox/issues/81)
@@ -228,5 +227,5 @@ ToDo: check if addressed
 - https://github.com/emNavi/Fast-LIO2
 - https://github.com/RoboFeng/RI-LIO
 - https://github.com/unitreerobotics/point_lio_unilidar
-
+- https://github.com/thisparticle/btsa (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/A-Dynamic-Aware-LIO.bib), dynamic scenes) 
 
