@@ -206,7 +206,6 @@ ToDo: check if addressed
 - https://github.com/MIT-SPARK/spark-fast-lio (2025)
 - https://arxiv.org/pdf/2503.12660 - KISS-SLAM (2025)
 - https://github.com/HxCa1/BEV-LIO-LC (2025)
-- https://arxiv.org/pdf/2410.05433 - 2FAST-LAMA (2025)
 - https://www.mdpi.com/2072-4292/17/15/2656 (2025)
 - https://arxiv.org/pdf/2410.08935 - VOXEL-SLAM (2024)
 - https://github.com/hku-mars/fast-livo2 (2024)
