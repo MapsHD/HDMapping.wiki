@@ -219,7 +219,6 @@ ToDo: check if addressed
 - S-FAST_LIO https://github.com/zlwang7/S-FAST_LIO (2022)
 - https://github.com/TixiaoShan/LVI-SAM (2021)
 - https://github.com/HesaiTechnology-Spatial-Perception/FAST_LIO_Hesai (2021)
-- https://arxiv.org/pdf/1907.02233 - LINS-SLAM (2020)
 - https://github.com/rsasaki0109/li_slam_ros2 (2020)
 - https://github.com/emNavi/Fast-LIO2
 - https://github.com/RoboFeng/RI-LIO
