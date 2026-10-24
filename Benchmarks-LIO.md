@@ -213,7 +213,6 @@ ToDo: check if addressed
 - https://www.mdpi.com/2072-4292/15/20/5074 (2023)
 - PVE-LIOM https://ieeexplore.ieee.org/document/10237251 (2023)
 - https://github.com/APRIL-ZJU/Coco-LIC (2023)
-- https://github.com/HViktorTsoi/PV-LIO (2023, addressed)
 - https://github.com/hku-mars/fast-livo (2022)
 - https://www.mdpi.com/1424-8220/22/2/520 - LEGO-LOAM-SC (2022)
 - https://github.com/lovelyyoshino/FAST_LIO2_Noted (2022)
