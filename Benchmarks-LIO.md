@@ -1,5 +1,7 @@
 If You are looking for end-to-end mobile mapping framework You can start from this project.
 We provide a benchmark for other approaches: 
+glass-lio (2026),
+FMCW-LIO (2026),
 MAP_LIO (2026),
 RKO-LIO (2026),
 R-VoxelMap (2026), 
@@ -74,6 +76,8 @@ It is designed for a benchmark.
 
 - https://github.com/MapsHD/benchmark-HDMapping-ground-truth (2026, 'Accepted SSRR 2026', [movie](https://youtu.be/8sHyUNC3mZs))
 - [1] https://github.com/MapsHD/benchmark-HDMapping_LIO-to-HDMapping (2026, 'Accepted SSRR 2026', [movie](https://youtu.be/9AUvPTLUcos))
+- https://github.com/Tim-HW/glass-lio/tree/main (2026)
+- https://github.com/IMRL/FMCW-LIO (2026)
 - [2] https://github.com/MapsHD/benchmark-MAP_LIO-to-HDMapping (2026, Science of Remote Sensing, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/MAP-LIO.bib), movie ToDo) 
 - [3] https://github.com/MapsHD/benchmark-rko_lio-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/RKO-LIO.bib), movie ToDo)
 - [4] https://github.com/MapsHD/benchmark-R-VoxelMap-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/R-VoxelMap.bib), movie ToDo)
@@ -191,8 +195,6 @@ ToDo Build issues:
 ToDo: check if addressed
 - https://github.com/cocel-postech/genz-lio (2026)
 - https://github.com/url-kaist/se3-livom-comfort (2026)
-- https://github.com/Tim-HW/glass-lio/tree/main (2026)
-- https://github.com/IMRL/FMCW-LIO (2026)
 - https://github.com/TUMFTM/FAR-LIO (2026)
 - https://github.com/alvgaona/fr-lio/tree/main (2026)
 - https://github.com/dongjae0107/LAPS (2026) Piotr
