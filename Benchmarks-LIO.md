@@ -78,7 +78,7 @@ It is designed for a benchmark.
 
 - https://github.com/MapsHD/benchmark-HDMapping-ground-truth (2026, 'Accepted SSRR 2026', [movie](https://youtu.be/8sHyUNC3mZs))
 - [1] https://github.com/MapsHD/benchmark-HDMapping_LIO-to-HDMapping (2026, 'Accepted SSRR 2026', [movie](https://youtu.be/9AUvPTLUcos))
-- [2] https://github.com/MapsHD/benchmark-fr-lio-to-HDMapping (2026, no-publication, BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/fr-lio.bib), movie ToDo)
+- [2] https://github.com/MapsHD/benchmark-fr-lio-to-HDMapping (2026, no-publication, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/fr-lio.bib), movie ToDo)
 - [3] https://github.com/MapsHD/benchmark-genz-lio-to-HDMapping (2026, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/genz-lio.bib), movie ToDo)
 - [4] https://github.com/MapsHD/benchmark-glass-lio-to-HDMapping (2026, no-publication)
 - [5] https://github.com/MapsHD/benchmark-FMCW-LIO-to-HDMapping (2026, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/FMCW-LIO.bib), movie ToDo)
