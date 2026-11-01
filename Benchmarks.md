@@ -33,3 +33,4 @@ ToDo
 - [Benchmarks / 360-camera](Benchmarks-360-camera)
 - [Benchmarks / RDVIO](Benchmarks-RDVIO)
 - [Benchmarks / AI_IMU](Benchmarks-AI_IMU)
+- [Benchmarks / OmniVLoc](OmniVLoc)
