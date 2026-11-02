@@ -197,7 +197,7 @@ ToDo Build issues:
 - https://github.com/gisbi-kim/SC-LeGO-LOAM (2018, IEEE/RSJ, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-LeGO-LOAM.bib))
   
 ToDo: check if addressed
-- https://superodometry.com/superloc
+- https://superodometry.com/superloc (2025)
 - https://github.com/ASIG-X/RESPLE2 (2026)
 - https://github.com/url-kaist/se3-livom-comfort (2026)
 - https://github.com/TUMFTM/FAR-LIO (2026)
