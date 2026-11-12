@@ -200,7 +200,6 @@ ToDo Build issues:
   
 ToDo: check if addressed
 - https://github.com/sparolab/SKiD-SLAM (2026)
-- https://github.com/ASIG-X/RESPLE2 (2026)
 - https://github.com/TUMFTM/FAR-LIO (2026)
 - https://github.com/dongjae0107/LAPS (2026) Piotr
 - https://xiaofan4122.github.io/Elevator_LIO_Page/ (2026)
