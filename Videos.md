@@ -1,3 +1,8 @@
+# 0.106 VIDEOs
+
+[![Make ground truth having TLS as a georeference](https://img.youtube.com/vi/dsJKdyYr9nc/default.jpg)](https://youtu.be/dsJKdyYr9nc)
+
+
 # 0.101 VIDEOs
 
 Make session from ALS
