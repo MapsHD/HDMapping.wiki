@@ -4,6 +4,11 @@ Make ground truth from MANDEYE data having TLS as a georeference
 
 [![Make ground truth having TLS as a georeference](https://img.youtube.com/vi/dsJKdyYr9nc/default.jpg)](https://youtu.be/dsJKdyYr9nc)
 
+Automatic loop closure thanks to fron camera, ICP and pose Graph SLAM.
+
+[![Make ground truth having TLS as a georeference](https://img.youtube.com/vi/bDj9pY88qKM/default.jpg)](https://youtu.be/bDj9pY88qKM)
+
+
 
 # 0.101 VIDEOs
 
