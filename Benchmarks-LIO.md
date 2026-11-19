@@ -235,9 +235,9 @@ ToDo: check if addressed
 - https://github.com/thisparticle/btsa (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/A-Dynamic-Aware-LIO.bib), dynamic scenes) 
 - https://github.com/KIT-ISAS/lili-om
 - https://github.com/YuePanEdward/MULLS
-- https://github.com/url-kaist/se3-livom-comfort (2026) -- addressed as SE3-LIO
-- https://superodometry.com/superloc (2025) -- addressed as SuperOdom https://github.com/MapsHD/benchmark-SuperOdometry-to-HDMapping
+
 
 Already addressed
 - SKID-SLAM (2026) - addresed as a https://github.com/MapsHD/benchmark-LIO-SAM-to-HDMapping
-
+- https://github.com/url-kaist/se3-livom-comfort (2026) -- addressed as SE3-LIO
+- https://superodometry.com/superloc (2025) -- addressed as SuperOdom https://github.com/MapsHD/benchmark-SuperOdometry-to-HDMapping
