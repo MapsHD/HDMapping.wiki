@@ -154,6 +154,9 @@ Datasets
 - https://thisparticle.github.io/geode/
 - https://grand-tour.leggedrobotics.com/
 
+Challenges
+- https://jonasfrey96.github.io/data_in_field_robotics/
+
 Algorithms without code
 - https://kafeiyin00.github.io/AEOS/ (2026, ISPRS-Elsevier, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/AEOS.bib), no source code)
 - VOX-LIO https://www.mdpi.com/2072-4292/17/13/2214 (2025, MDPI Remote Sensing, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/VOX-LIO.bib), no source code)
