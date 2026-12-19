@@ -209,6 +209,7 @@ ToDo Build issues:
 - https://github.com/gisbi-kim/SC-LeGO-LOAM (2018, IEEE/RSJ, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/SC-LeGO-LOAM.bib))
   
 ToDo: check if addressed
+- https://github.com/hku-mars/DALIO (2026)
 - https://github.com/PRBonn/retro_slam (2026)
 - https://arxiv.org/html/2611.16918v1 (2026)
 - https://github.com/TUMFTM/FAR-LIO (2026)
