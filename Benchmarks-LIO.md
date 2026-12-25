@@ -25,7 +25,8 @@ RESPLE (2025),
 GenZ-ICP (2025), 
 MM-LINS (2025), 
 KISS-SLAM (2025),
-PIN_SLAM (2024)
+LIO-GVM (2024),
+PIN_SLAM (2024),
 SR-LIO (2024),
 Voxel-SLAM (2024), 
 NV-LIOM (2024), 
@@ -108,7 +109,7 @@ It is designed for a benchmark.
 - [24] https://github.com/MapsHD/benchmark-GenZ-ICP-to-HDMapping (2025, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/GenZ-ICP.bib), [movie](https://youtu.be/vgGkucOBVg4))
 - [25] https://github.com/MapsHD/benchmark-MM-LINS-to-HDMapping (2025, TIV, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/MM-LINS.bib), movie ToDo)
 - [26] https://github.com/MapsHD/benchmark-KISS-SLAM-to-HDMapping (2025, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/kiss-slam.bib))
-- [27] https://github.com/Ji1Xingyu/lio_gvm (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-GVM.bib))
+- [27] https://github.com/MapsHD/benchmark-LIO-GVM-to-HDMapping (2024, RA-L, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/LIO-GVM.bib))
 - [28] https://github.com/MapsHD/benchmark-PIN-SLAM-to-HDMapping (2024, TRO, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/PIN-SLAM.bib), movie ToDo)
 - [29] https://github.com/MapsHD/benchmark-SR-LIO-to-HDMapping (2024, IROS, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/sr-lio.bib), movie ToDo)
 - [30] https://github.com/MapsHD/benchmark-Voxel-SLAM-to-HDMapping (2024, arXiv, [BIB](https://github.com/MapsHD/HDMapping/blob/main/bib/Voxel-SLAM.bib), 2nd place ICRA HILTI 2023 SLAM Challenge, 1st place ICCV 2023 SLAM Challenge, movie ToDo)
